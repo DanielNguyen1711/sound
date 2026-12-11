@@ -1,0 +1,203 @@
+{
+ "danbau": {
+  "c4": "danbau/c4.mp3",
+  "d4": "danbau/d4.mp3",
+  "e4": "danbau/e4.mp3",
+  "f4": "danbau/f4.mp3",
+  "g4": "danbau/g4.mp3",
+  "a4": "danbau/a4.mp3",
+  "b4": "danbau/b4.mp3",
+  "c5": "danbau/c5.mp3",
+  "d5": "danbau/d5.mp3",
+  "e5": "danbau/e5.mp3",
+  "f5": "danbau/f5.mp3"
+ },
+ "dantranh": {
+  "d4": "dantranh/d4.mp3",
+  "e4": "dantranh/e4.mp3",
+  "f4": "dantranh/f4.mp3",
+  "g4": "dantranh/g4.mp3",
+  "a4": "dantranh/a4.mp3",
+  "b4": "dantranh/b4.mp3",
+  "c5": "dantranh/c5.mp3",
+  "d5": "dantranh/d5.mp3",
+  "e5": "dantranh/e5.mp3",
+  "f5": "dantranh/f5.mp3",
+  "g5": "dantranh/g5.mp3",
+  "a5": "dantranh/a5.mp3"
+ },
+ "dannguyet": {
+  "g3": "dannguyet/g3.mp3",
+  "a3": "dannguyet/a3.mp3",
+  "b3": "dannguyet/b3.mp3",
+  "c4": "dannguyet/c4.mp3",
+  "d4": "dannguyet/d4.mp3",
+  "e4": "dannguyet/e4.mp3",
+  "f4": "dannguyet/f4.mp3",
+  "g4": "dannguyet/g4.mp3"
+ },
+ "dannhi": {
+  "d4": "dannhi/d4.mp3",
+  "e4": "dannhi/e4.mp3",
+  "f4": "dannhi/f4.mp3",
+  "g4": "dannhi/g4.mp3",
+  "a4": "dannhi/a4.mp3",
+  "b4": "dannhi/b4.mp3",
+  "c5": "dannhi/c5.mp3",
+  "d5": "dannhi/d5.mp3",
+  "e5": "dannhi/e5.mp3"
+ },
+ "gayageum": {
+  "g3": "gayageum/g3.mp3",
+  "a3": "gayageum/a3.mp3",
+  "b3": "gayageum/b3.mp3",
+  "c4": "gayageum/c4.mp3",
+  "d4": "gayageum/d4.mp3",
+  "e4": "gayageum/e4.mp3",
+  "f4": "gayageum/f4.mp3"
+ },
+ "daegeum": {
+  "g4": "daegeum/g4.mp3",
+  "a4": "daegeum/a4.mp3",
+  "b4": "daegeum/b4.mp3",
+  "c5": "daegeum/c5.mp3",
+  "d5": "daegeum/d5.mp3",
+  "e5": "daegeum/e5.mp3"
+ },
+ "dombra": {
+  "a2": "dombra/a2.mp3",
+  "b2": "dombra/b2.mp3",
+  "c3": "dombra/c3.mp3",
+  "d3": "dombra/d3.mp3",
+  "e3": "dombra/e3.mp3",
+  "f3": "dombra/f3.mp3",
+  "g3": "dombra/g3.mp3",
+  "a3": "dombra/a3.mp3",
+  "b3": "dombra/b3.mp3",
+  "c4": "dombra/c4.mp3",
+  "d4": "dombra/d4.mp3",
+  "e4": "dombra/e4.mp3",
+  "f4": "dombra/f4.mp3"
+ },
+ "kobyz": {
+  "c3": "kobyz/c3.mp3",
+  "d3": "kobyz/d3.mp3",
+  "e3": "kobyz/e3.mp3",
+  "f3": "kobyz/f3.mp3",
+  "g3": "kobyz/g3.mp3",
+  "a3": "kobyz/a3.mp3",
+  "b3": "kobyz/b3.mp3",
+  "c4": "kobyz/c4.mp3"
+ },
+ "sybyzgy": {
+  "d4": "sybyzgy/d4.mp3",
+  "e4": "sybyzgy/e4.mp3",
+  "f4": "sybyzgy/f4.mp3",
+  "g4": "sybyzgy/g4.mp3",
+  "a4": "sybyzgy/a4.mp3",
+  "b4": "sybyzgy/b4.mp3",
+  "c5": "sybyzgy/c5.mp3"
+ },
+ "kung": [
+  "fx/kung.mp3"
+ ],
+ "deok": [
+  "fx/deok.mp3"
+ ],
+ "gideok": [
+  "fx/gideok.mp3"
+ ],
+ "gullim": [
+  "fx/gullim.mp3"
+ ],
+ "dongson": [
+  "fx/dongson.mp3"
+ ],
+ "dongsonedge": [
+  "fx/dongsonedge.mp3"
+ ],
+ "bell": [
+  "fx/bell.mp3"
+ ],
+ "wind": [
+  "fx/wind.mp3"
+ ],
+ "kobyzdrone": [
+  "fx/kobyzdrone.mp3"
+ ],
+ "throat": [
+  "fx/throat.mp3"
+ ],
+ "bell_sound": [
+  "full/bell_sound.mp3"
+ ],
+ "daegeum_melody": [
+  "full/daegeum_melody.mp3"
+ ],
+ "daegeum_sound": [
+  "full/daegeum_sound.mp3"
+ ],
+ "danbau_melody": [
+  "full/danbau_melody.mp3"
+ ],
+ "danbau_sound": [
+  "full/danbau_sound.mp3"
+ ],
+ "dannguyet_melody": [
+  "full/dannguyet_melody.mp3"
+ ],
+ "dannguyet_sound": [
+  "full/dannguyet_sound.mp3"
+ ],
+ "dannhi_melody": [
+  "full/dannhi_melody.mp3"
+ ],
+ "dannhi_sound": [
+  "full/dannhi_sound.mp3"
+ ],
+ "dantranh_melody": [
+  "full/dantranh_melody.mp3"
+ ],
+ "dantranh_sound": [
+  "full/dantranh_sound.mp3"
+ ],
+ "dombra_melody": [
+  "full/dombra_melody.mp3"
+ ],
+ "dombra_sound": [
+  "full/dombra_sound.mp3"
+ ],
+ "dongson_melody": [
+  "full/dongson_melody.mp3"
+ ],
+ "dongson_sound": [
+  "full/dongson_sound.mp3"
+ ],
+ "gayageum_melody": [
+  "full/gayageum_melody.mp3"
+ ],
+ "gayageum_sound": [
+  "full/gayageum_sound.mp3"
+ ],
+ "janggu_melody": [
+  "full/janggu_melody.mp3"
+ ],
+ "janggu_sound": [
+  "full/janggu_sound.mp3"
+ ],
+ "kobyz_melody": [
+  "full/kobyz_melody.mp3"
+ ],
+ "kobyz_sound": [
+  "full/kobyz_sound.mp3"
+ ],
+ "korkyt_sound": [
+  "full/korkyt_sound.mp3"
+ ],
+ "sybyzgy_melody": [
+  "full/sybyzgy_melody.mp3"
+ ],
+ "sybyzgy_sound": [
+  "full/sybyzgy_sound.mp3"
+ ]
+}
